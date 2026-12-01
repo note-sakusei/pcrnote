@@ -172,6 +172,7 @@ pcrunit.PC_UNIT_INFO_LIST = [
     ['nozomi_christmas', 'ノゾミ(クリスマス)', './img/arena/ノゾミ(クリスマス).jpg', true],
     ['yukari_camp', 'ユカリ(キャンプ)', './img/arena/ユカリ(キャンプ).jpg', true],
     ['mihuyu', 'ミフユ', './img/arena/ミフユ.jpg', true],
+    ['kururu_christmas', 'クルル(クリスマス)', './img/arena/クルル(クリスマス).jpg', true],
     ['akino_and_saren', 'アキノ＆サレン', './img/arena/アキノ＆サレン.jpg', true],
     ['rin_ranger', 'リン(レンジャー)', './img/arena/リン(レンジャー).jpg', true],
     ['nozomi_liberator', 'ノゾミ(リベレイター)', './img/arena/ノゾミ(リベレイター).jpg', true],
@@ -388,6 +389,7 @@ pcrunit.NPC_UNIT_INFO_LIST = [
     ['greatergolem', 'グレーターゴーレム', './img/clanbattle/グレーターゴーレム.jpg', true],
     ['livingmail', 'リビングメイル', './img/clanbattle/リビングメイル.jpg', true],
     ['madamelectra', 'マダムエレクトラ', './img/clanbattle/マダムエレクトラ.jpg', true],
+    ['mountpenguin', 'マウントペンギン', './img/clanbattle/マウントペンギン.jpg', true],
     ['wyvern', 'ワイバーン', './img/clanbattle/ワイバーン.jpg', true]
   ],
   // 2番目
